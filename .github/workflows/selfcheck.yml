@@ -1,0 +1,32 @@
+name: 控制表自检
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: 穷举校验控制方程
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 跑自检并与存档结果比对
+        run: node tools/verify.mjs
+
+      - name: 上传本次自检输出
+        if: always()
+        run: node tools/控制表自检.mjs > selfcheck.json || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: selfcheck-result
+          path: selfcheck.json
+          if-no-files-found: ignore
