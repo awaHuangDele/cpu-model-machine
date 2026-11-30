@@ -1,0 +1,17 @@
+# 代码与文档责任人
+# 注意：私有仓库在 Free 计划下不支持分支保护，CODEOWNERS 不会自动请求 review，
+# 这里主要作为"谁负责哪块"的书面约定。
+# 语法与生效规则见 https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# 兜底：所有未单独指定的文件
+*                       @awaHuangDele
+
+# 模块交付卡：谁负责谁维护
+docs/modules/A_*        @xunzi0723
+docs/modules/B_*        @wenwuhh
+docs/modules/C_*        @mouse9191
+
+# 工程文件、校验工具、CI 由组长统一把关
+/proteus/               @awaHuangDele
+/tools/                 @awaHuangDele
+/.github/               @awaHuangDele
