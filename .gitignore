@@ -1,0 +1,28 @@
+# Proteus 临时与本地文件
+*.workspace
+*.lck
+*.bak
+Project Backups/
+Last Loaded *.pdsbak
+
+# 大体积位图（screenshots 里的 png 不受影响）
+*.BMP
+*.bmp
+
+# 打包产物
+*.zip
+*.rar
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

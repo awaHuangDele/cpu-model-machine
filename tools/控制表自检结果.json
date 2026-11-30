@@ -1,0 +1,244 @@
+{
+  "status": "PASS",
+  "assertions": 163582,
+  "controlCells": 512,
+  "arithmeticPairs": 65536,
+  "arithmeticCases": 131072,
+  "shiftCases": 512,
+  "instructionCases": 2048,
+  "phaseTrace": [
+    {
+      "edge": 0,
+      "clk": 1,
+      "p": 1,
+      "raw": 0,
+      "t": 7,
+      "window": true,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 1,
+      "clk": 0,
+      "p": 1,
+      "raw": 0,
+      "t": 7,
+      "window": true,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 2,
+      "clk": 1,
+      "p": 2,
+      "raw": 0,
+      "t": 7,
+      "window": true,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 3,
+      "clk": 0,
+      "p": 2,
+      "raw": 0,
+      "t": 7,
+      "window": true,
+      "k": true,
+      "drivers": []
+    },
+    {
+      "edge": 4,
+      "clk": 1,
+      "p": 3,
+      "raw": 0,
+      "t": 7,
+      "window": true,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 5,
+      "clk": 0,
+      "p": 3,
+      "raw": 0,
+      "t": 7,
+      "window": true,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 6,
+      "clk": 1,
+      "p": 0,
+      "raw": 0,
+      "t": 7,
+      "window": false,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 7,
+      "clk": 0,
+      "p": 0,
+      "raw": 1,
+      "t": 0,
+      "window": false,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 8,
+      "clk": 1,
+      "p": 1,
+      "raw": 1,
+      "t": 0,
+      "window": true,
+      "k": false,
+      "drivers": [
+        "PC"
+      ]
+    },
+    {
+      "edge": 9,
+      "clk": 0,
+      "p": 1,
+      "raw": 1,
+      "t": 0,
+      "window": true,
+      "k": false,
+      "drivers": [
+        "PC"
+      ]
+    },
+    {
+      "edge": 10,
+      "clk": 1,
+      "p": 2,
+      "raw": 1,
+      "t": 0,
+      "window": true,
+      "k": false,
+      "drivers": [
+        "PC"
+      ]
+    },
+    {
+      "edge": 11,
+      "clk": 0,
+      "p": 2,
+      "raw": 1,
+      "t": 0,
+      "window": true,
+      "k": true,
+      "drivers": [
+        "PC"
+      ]
+    },
+    {
+      "edge": 12,
+      "clk": 1,
+      "p": 3,
+      "raw": 1,
+      "t": 0,
+      "window": true,
+      "k": false,
+      "drivers": [
+        "PC"
+      ]
+    },
+    {
+      "edge": 13,
+      "clk": 0,
+      "p": 3,
+      "raw": 1,
+      "t": 0,
+      "window": true,
+      "k": false,
+      "drivers": [
+        "PC"
+      ]
+    },
+    {
+      "edge": 14,
+      "clk": 1,
+      "p": 0,
+      "raw": 1,
+      "t": 0,
+      "window": false,
+      "k": false,
+      "drivers": []
+    },
+    {
+      "edge": 15,
+      "clk": 0,
+      "p": 0,
+      "raw": 2,
+      "t": 1,
+      "window": false,
+      "k": false,
+      "drivers": []
+    }
+  ],
+  "demoTrace": [
+    {
+      "instruction": 1,
+      "address": 0,
+      "ir": 0,
+      "pc": 1,
+      "ac": 5,
+      "out": 0,
+      "m0f": 0
+    },
+    {
+      "instruction": 2,
+      "address": 1,
+      "ir": 46,
+      "pc": 2,
+      "ac": 8,
+      "out": 0,
+      "m0f": 0
+    },
+    {
+      "instruction": 3,
+      "address": 2,
+      "ir": 160,
+      "pc": 3,
+      "ac": 16,
+      "out": 0,
+      "m0f": 0
+    },
+    {
+      "instruction": 4,
+      "address": 3,
+      "ir": 111,
+      "pc": 4,
+      "ac": 16,
+      "out": 0,
+      "m0f": 16
+    },
+    {
+      "instruction": 5,
+      "address": 4,
+      "ir": 143,
+      "pc": 5,
+      "ac": 16,
+      "out": 0,
+      "m0f": 16
+    },
+    {
+      "instruction": 6,
+      "address": 5,
+      "ir": 224,
+      "pc": 6,
+      "ac": 16,
+      "out": 16,
+      "m0f": 16
+    }
+  ],
+  "limitations": [
+    "ideal gate delays only",
+    "does not prove Proteus pin models, timing widths or physical wiring",
+    "mode changes permitted only at P0 with CLK=0 and no pending manual write"
+  ]
+}

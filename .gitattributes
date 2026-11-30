@@ -1,0 +1,8 @@
+* text=auto
+
+# Proteus 工程与图纸按二进制处理，避免 diff 乱码
+*.pdsprj  binary
+*.PDF     binary
+*.pdf     binary
+*.png     binary
+*.docx    binary
